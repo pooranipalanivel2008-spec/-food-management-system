@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Food Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Foodie - Online Food Management</h1>
+    <p>Order your favourite food online</p>
+  </header>
+
+  <main class="container">
+    <section class="menu-section">
+      <h2>Our Menu</h2>
+      <div class="food-list">
+        <article class="food-card">
+          <h3>Veg Burger</h3>
+          <p>Price: Rs. 120</p>
+          <button onclick="addToCart('Veg Burger', 120)">Add to Cart</button>
+        </article>
+        <article class="food-card">
+          <h3>Pizza</h3>
+          <p>Price: Rs. 250</p>
+          <button onclick="addToCart('Pizza', 250)">Add to Cart</button>
+        </article>
+        <article class="food-card">
+          <h3>Chicken Biryani</h3>
+          <p>Price: Rs. 180</p>
+          <button onclick="addToCart('Chicken Biryani', 180)">Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="cart-section">
+      <h2>Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <h3>Total: Rs. <span id="total">0</span></h3>
+      <button id="checkout-btn" onclick="checkout()">Place Order</button>
+      <p id="message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Foodie Online Food Management System</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
